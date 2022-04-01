@@ -1,44 +1,40 @@
-[node-simple-ipc](../README.md) / RemoteError
-
-# Class: RemoteError
+# Class: NotFoundError
 
 ## Hierarchy
 
 - `Error`
 
-  ↳ **`RemoteError`**
+  ↳ **`NotFoundError`**
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](RemoteError.md#constructor)
+- [constructor](../wiki/NotFoundError#constructor)
 
 ### Properties
 
-- [message](RemoteError.md#message)
-- [name](RemoteError.md#name)
-- [remoteError](RemoteError.md#remoteerror)
-- [stack](RemoteError.md#stack)
-- [prepareStackTrace](RemoteError.md#preparestacktrace)
-- [stackTraceLimit](RemoteError.md#stacktracelimit)
+- [message](../wiki/NotFoundError#message)
+- [name](../wiki/NotFoundError#name)
+- [stack](../wiki/NotFoundError#stack)
+- [prepareStackTrace](../wiki/NotFoundError#preparestacktrace)
+- [stackTraceLimit](../wiki/NotFoundError#stacktracelimit)
 
 ### Methods
 
-- [captureStackTrace](RemoteError.md#capturestacktrace)
+- [captureStackTrace](../wiki/NotFoundError#capturestacktrace)
 
 ## Constructors
 
 ### constructor
 
-• **new RemoteError**(`message?`, `remoteError`)
+• **new NotFoundError**(`message?`)
 
 #### Parameters
 
 | Name | Type | Default value |
 | :------ | :------ | :------ |
-| `message` | `string` | `'Remote error.'` |
-| `remoteError` | [`SerializedError`](../interfaces/SerializedError.md) | `undefined` |
+| `message` | `string` | `'Not found.'` |
 
 #### Overrides
 
@@ -46,7 +42,7 @@ Error.constructor
 
 #### Defined in
 
-[src/errors/remote-error.ts:6](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/errors/remote-error.ts#L6)
+[src/errors/not-found-error.ts:2](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/errors/not-found-error.ts#L2)
 
 ## Properties
 
@@ -75,16 +71,6 @@ Error.name
 #### Defined in
 
 node_modules/typescript/lib/lib.es5.d.ts:1022
-
-___
-
-### remoteError
-
-• **remoteError**: [`SerializedError`](../interfaces/SerializedError.md)
-
-#### Defined in
-
-[src/errors/remote-error.ts:4](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/errors/remote-error.ts#L4)
 
 ___
 

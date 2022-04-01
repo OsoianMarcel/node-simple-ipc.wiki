@@ -1,42 +1,40 @@
-[node-simple-ipc](../README.md) / NotFoundError
-
-# Class: NotFoundError
+# Class: TimeoutError
 
 ## Hierarchy
 
 - `Error`
 
-  ↳ **`NotFoundError`**
+  ↳ **`TimeoutError`**
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](NotFoundError.md#constructor)
+- [constructor](../wiki/TimeoutError#constructor)
 
 ### Properties
 
-- [message](NotFoundError.md#message)
-- [name](NotFoundError.md#name)
-- [stack](NotFoundError.md#stack)
-- [prepareStackTrace](NotFoundError.md#preparestacktrace)
-- [stackTraceLimit](NotFoundError.md#stacktracelimit)
+- [message](../wiki/TimeoutError#message)
+- [name](../wiki/TimeoutError#name)
+- [stack](../wiki/TimeoutError#stack)
+- [prepareStackTrace](../wiki/TimeoutError#preparestacktrace)
+- [stackTraceLimit](../wiki/TimeoutError#stacktracelimit)
 
 ### Methods
 
-- [captureStackTrace](NotFoundError.md#capturestacktrace)
+- [captureStackTrace](../wiki/TimeoutError#capturestacktrace)
 
 ## Constructors
 
 ### constructor
 
-• **new NotFoundError**(`message?`)
+• **new TimeoutError**(`message?`)
 
 #### Parameters
 
 | Name | Type | Default value |
 | :------ | :------ | :------ |
-| `message` | `string` | `'Not found.'` |
+| `message` | `string` | `'Timeout error.'` |
 
 #### Overrides
 
@@ -44,7 +42,7 @@ Error.constructor
 
 #### Defined in
 
-[src/errors/not-found-error.ts:2](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/errors/not-found-error.ts#L2)
+[src/errors/timeout-error.ts:2](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/errors/timeout-error.ts#L2)
 
 ## Properties
 

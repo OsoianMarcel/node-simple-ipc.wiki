@@ -1,5 +1,3 @@
-[node-simple-ipc](../README.md) / IpcInput
-
 # Interface: IpcInput<D\>
 
 ## Type parameters
@@ -12,10 +10,10 @@
 
 ### Properties
 
-- [correlationId](IpcInput.md#correlationid)
-- [data](IpcInput.md#data)
-- [name](IpcInput.md#name)
-- [type](IpcInput.md#type)
+- [correlationId](../wiki/IpcInput#correlationid)
+- [data](../wiki/IpcInput#data)
+- [name](../wiki/IpcInput#name)
+- [type](../wiki/IpcInput#type)
 
 ## Properties
 
@@ -51,7 +49,7 @@ ___
 
 ### type
 
-• **type**: [`Input`](../enums/IpcDataType.md#input)
+• **type**: [`Input`](../wiki/IpcDataType#input)
 
 #### Defined in
 

@@ -1,21 +1,19 @@
-[node-simple-ipc](../README.md) / NodeSimpleIpc
-
 # Class: NodeSimpleIpc
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](NodeSimpleIpc.md#constructor)
+- [constructor](../wiki/NodeSimpleIpc#constructor)
 
 ### Methods
 
-- [act](NodeSimpleIpc.md#act)
-- [add](NodeSimpleIpc.md#add)
-- [emit](NodeSimpleIpc.md#emit)
-- [off](NodeSimpleIpc.md#off)
-- [on](NodeSimpleIpc.md#on)
-- [once](NodeSimpleIpc.md#once)
+- [act](../wiki/NodeSimpleIpc#act)
+- [add](../wiki/NodeSimpleIpc#add)
+- [emit](../wiki/NodeSimpleIpc#emit)
+- [off](../wiki/NodeSimpleIpc#off)
+- [on](../wiki/NodeSimpleIpc#on)
+- [once](../wiki/NodeSimpleIpc#once)
 
 ## Constructors
 
@@ -29,7 +27,7 @@ Constructor.
 
 | Name | Type | Default value | Description |
 | :------ | :------ | :------ | :------ |
-| `ipcProc` | [`IpcProcess`](../interfaces/IpcProcess.md) | `process` | IPC process (NodeJS.process or ChildProcess). By default "process" will be used. |
+| `ipcProc` | [`IpcProcess`](../wiki/IpcProcess) | `process` | IPC process (NodeJS.process or ChildProcess). By default "process" will be used. |
 
 #### Defined in
 
@@ -55,7 +53,7 @@ Start a request.
 | :------ | :------ | :------ |
 | `name` | `string` | Endpoint name. |
 | `data?` | `unknown` | Request data (optional). |
-| `options` | [`IpcActOptions`](../interfaces/IpcActOptions.md) | Request options. |
+| `options` | [`IpcActOptions`](../wiki/IpcActOptions) | Request options. |
 
 #### Returns
 
@@ -71,7 +69,7 @@ ___
 
 ### add
 
-▸ **add**<`I`, `O`\>(`name`, `handlerFn`): [`NodeSimpleIpc`](NodeSimpleIpc.md)
+▸ **add**<`I`, `O`\>(`name`, `handlerFn`): [`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
 
 Add an endpoint.
 
@@ -87,11 +85,11 @@ Add an endpoint.
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `name` | `string` | Endpoint name. |
-| `handlerFn` | [`IpcHandler`](../README.md#ipchandler)<`I`, `O`\> | Handler function. |
+| `handlerFn` | [`IpcHandler`](../wiki/Home#ipchandler)<`I`, `O`\> | Handler function. |
 
 #### Returns
 
-[`NodeSimpleIpc`](NodeSimpleIpc.md)
+[`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
 
 Returns a reference to the NodeSimpleIpc.
 
@@ -128,7 +126,7 @@ ___
 
 ### off
 
-▸ **off**<`T`\>(`event`, `handler`): [`NodeSimpleIpc`](NodeSimpleIpc.md)
+▸ **off**<`T`\>(`event`, `handler`): [`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
 
 Removes the specified listener from the listener array.
 
@@ -143,11 +141,11 @@ Removes the specified listener from the listener array.
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `event` | `string` | Event name. |
-| `handler` | [`EventHandler`](../README.md#eventhandler)<`T`\> | Listener function. |
+| `handler` | [`EventHandler`](../wiki/Home#eventhandler)<`T`\> | Listener function. |
 
 #### Returns
 
-[`NodeSimpleIpc`](NodeSimpleIpc.md)
+[`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
 
 Returns a reference to the NodeSimpleIpc.
 
@@ -159,7 +157,7 @@ ___
 
 ### on
 
-▸ **on**<`T`\>(`event`, `handler`): [`NodeSimpleIpc`](NodeSimpleIpc.md)
+▸ **on**<`T`\>(`event`, `handler`): [`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
 
 Adds the listener function to the end of the listeners.
 
@@ -174,11 +172,11 @@ Adds the listener function to the end of the listeners.
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `event` | `string` | Event name. |
-| `handler` | [`EventHandler`](../README.md#eventhandler)<`T`\> | Listener function. |
+| `handler` | [`EventHandler`](../wiki/Home#eventhandler)<`T`\> | Listener function. |
 
 #### Returns
 
-[`NodeSimpleIpc`](NodeSimpleIpc.md)
+[`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
 
 Returns a reference to the NodeSimpleIpc.
 
@@ -190,7 +188,7 @@ ___
 
 ### once
 
-▸ **once**<`T`\>(`event`, `handler`): [`NodeSimpleIpc`](NodeSimpleIpc.md)
+▸ **once**<`T`\>(`event`, `handler`): [`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
 
 Adds a one-time listener function for the event. The next time event is triggered, this listener is removed and then invoked.
 
@@ -205,11 +203,11 @@ Adds a one-time listener function for the event. The next time event is triggere
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `event` | `string` | Event name. |
-| `handler` | [`EventHandler`](../README.md#eventhandler)<`T`\> | Listener function. |
+| `handler` | [`EventHandler`](../wiki/Home#eventhandler)<`T`\> | Listener function. |
 
 #### Returns
 
-[`NodeSimpleIpc`](NodeSimpleIpc.md)
+[`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
 
 Returns a reference to the NodeSimpleIpc.
 

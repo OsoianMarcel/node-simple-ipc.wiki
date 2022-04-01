@@ -1,13 +1,11 @@
-[node-simple-ipc](../README.md) / IpcProcess
-
 # Interface: IpcProcess
 
 ## Table of contents
 
 ### Methods
 
-- [on](IpcProcess.md#on)
-- [send](IpcProcess.md#send)
+- [on](../wiki/IpcProcess#on)
+- [send](../wiki/IpcProcess#send)
 
 ## Methods
 

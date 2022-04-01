@@ -1,5 +1,3 @@
-[node-simple-ipc](../README.md) / IpcEvent
-
 # Interface: IpcEvent<D\>
 
 ## Type parameters
@@ -12,9 +10,9 @@
 
 ### Properties
 
-- [data](IpcEvent.md#data)
-- [name](IpcEvent.md#name)
-- [type](IpcEvent.md#type)
+- [data](../wiki/IpcEvent#data)
+- [name](../wiki/IpcEvent#name)
+- [type](../wiki/IpcEvent#type)
 
 ## Properties
 
@@ -40,7 +38,7 @@ ___
 
 ### type
 
-• **type**: [`Event`](../enums/IpcDataType.md#event)
+• **type**: [`Event`](../wiki/IpcDataType#event)
 
 #### Defined in
 

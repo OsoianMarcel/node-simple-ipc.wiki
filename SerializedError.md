@@ -1,14 +1,12 @@
-[node-simple-ipc](../README.md) / SerializedError
-
 # Interface: SerializedError
 
 ## Table of contents
 
 ### Properties
 
-- [message](SerializedError.md#message)
-- [name](SerializedError.md#name)
-- [stack](SerializedError.md#stack)
+- [message](../wiki/SerializedError#message)
+- [name](../wiki/SerializedError#name)
+- [stack](../wiki/SerializedError#stack)
 
 ## Properties
 

@@ -1,5 +1,3 @@
-[node-simple-ipc](../README.md) / IpcOutput
-
 # Interface: IpcOutput<D\>
 
 ## Type parameters
@@ -12,11 +10,11 @@
 
 ### Properties
 
-- [correlationId](IpcOutput.md#correlationid)
-- [data](IpcOutput.md#data)
-- [error](IpcOutput.md#error)
-- [name](IpcOutput.md#name)
-- [type](IpcOutput.md#type)
+- [correlationId](../wiki/IpcOutput#correlationid)
+- [data](../wiki/IpcOutput#data)
+- [error](../wiki/IpcOutput#error)
+- [name](../wiki/IpcOutput#name)
+- [type](../wiki/IpcOutput#type)
 
 ## Properties
 
@@ -42,7 +40,7 @@ ___
 
 ### error
 
-• `Optional` **error**: [`SerializedError`](SerializedError.md)
+• `Optional` **error**: [`SerializedError`](../wiki/SerializedError)
 
 #### Defined in
 
@@ -62,7 +60,7 @@ ___
 
 ### type
 
-• **type**: [`Output`](../enums/IpcDataType.md#output)
+• **type**: [`Output`](../wiki/IpcDataType#output)
 
 #### Defined in
 

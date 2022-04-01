@@ -1,14 +1,12 @@
-[node-simple-ipc](../README.md) / IpcDataType
-
 # Enumeration: IpcDataType
 
 ## Table of contents
 
 ### Enumeration members
 
-- [Event](IpcDataType.md#event)
-- [Input](IpcDataType.md#input)
-- [Output](IpcDataType.md#output)
+- [Event](../wiki/IpcDataType#event)
+- [Input](../wiki/IpcDataType#input)
+- [Output](../wiki/IpcDataType#output)
 
 ## Enumeration members
 

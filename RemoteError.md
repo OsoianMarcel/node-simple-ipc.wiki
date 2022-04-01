@@ -1,42 +1,42 @@
-[node-simple-ipc](../README.md) / TimeoutError
-
-# Class: TimeoutError
+# Class: RemoteError
 
 ## Hierarchy
 
 - `Error`
 
-  ↳ **`TimeoutError`**
+  ↳ **`RemoteError`**
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](TimeoutError.md#constructor)
+- [constructor](../wiki/RemoteError#constructor)
 
 ### Properties
 
-- [message](TimeoutError.md#message)
-- [name](TimeoutError.md#name)
-- [stack](TimeoutError.md#stack)
-- [prepareStackTrace](TimeoutError.md#preparestacktrace)
-- [stackTraceLimit](TimeoutError.md#stacktracelimit)
+- [message](../wiki/RemoteError#message)
+- [name](../wiki/RemoteError#name)
+- [remoteError](../wiki/RemoteError#remoteerror)
+- [stack](../wiki/RemoteError#stack)
+- [prepareStackTrace](../wiki/RemoteError#preparestacktrace)
+- [stackTraceLimit](../wiki/RemoteError#stacktracelimit)
 
 ### Methods
 
-- [captureStackTrace](TimeoutError.md#capturestacktrace)
+- [captureStackTrace](../wiki/RemoteError#capturestacktrace)
 
 ## Constructors
 
 ### constructor
 
-• **new TimeoutError**(`message?`)
+• **new RemoteError**(`message?`, `remoteError`)
 
 #### Parameters
 
 | Name | Type | Default value |
 | :------ | :------ | :------ |
-| `message` | `string` | `'Timeout error.'` |
+| `message` | `string` | `'Remote error.'` |
+| `remoteError` | [`SerializedError`](../wiki/SerializedError) | `undefined` |
 
 #### Overrides
 
@@ -44,7 +44,7 @@ Error.constructor
 
 #### Defined in
 
-[src/errors/timeout-error.ts:2](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/errors/timeout-error.ts#L2)
+[src/errors/remote-error.ts:6](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/errors/remote-error.ts#L6)
 
 ## Properties
 
@@ -73,6 +73,16 @@ Error.name
 #### Defined in
 
 node_modules/typescript/lib/lib.es5.d.ts:1022
+
+___
+
+### remoteError
+
+• **remoteError**: [`SerializedError`](../wiki/SerializedError)
+
+#### Defined in
+
+[src/errors/remote-error.ts:4](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/errors/remote-error.ts#L4)
 
 ___
 

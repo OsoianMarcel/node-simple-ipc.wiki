@@ -1,53 +1,51 @@
-node-simple-ipc
-
 # node-simple-ipc
 
 ## Table of contents
 
 ### References
 
-- [default](README.md#default)
+- [default](../wiki/Home#default)
 
 ### Enumerations
 
-- [IpcDataType](enums/IpcDataType.md)
+- [IpcDataType](../wiki/IpcDataType)
 
 ### Classes
 
-- [NodeSimpleIpc](classes/NodeSimpleIpc.md)
-- [NotFoundError](classes/NotFoundError.md)
-- [RemoteError](classes/RemoteError.md)
-- [TimeoutError](classes/TimeoutError.md)
+- [NodeSimpleIpc](../wiki/NodeSimpleIpc)
+- [NotFoundError](../wiki/NotFoundError)
+- [RemoteError](../wiki/RemoteError)
+- [TimeoutError](../wiki/TimeoutError)
 
 ### Interfaces
 
-- [IpcActOptions](interfaces/IpcActOptions.md)
-- [IpcEvent](interfaces/IpcEvent.md)
-- [IpcInput](interfaces/IpcInput.md)
-- [IpcOutput](interfaces/IpcOutput.md)
-- [IpcProcess](interfaces/IpcProcess.md)
-- [SerializedError](interfaces/SerializedError.md)
+- [IpcActOptions](../wiki/IpcActOptions)
+- [IpcEvent](../wiki/IpcEvent)
+- [IpcInput](../wiki/IpcInput)
+- [IpcOutput](../wiki/IpcOutput)
+- [IpcProcess](../wiki/IpcProcess)
+- [SerializedError](../wiki/SerializedError)
 
 ### Type aliases
 
-- [EventHandler](README.md#eventhandler)
-- [IpcHandler](README.md#ipchandler)
+- [EventHandler](../wiki/Home#eventhandler)
+- [IpcHandler](../wiki/Home#ipchandler)
 
 ### Functions
 
-- [assertValidIpcHandler](README.md#assertvalidipchandler)
-- [assertValidIpcName](README.md#assertvalidipcname)
-- [isIpcEvent](README.md#isipcevent)
-- [isIpcInput](README.md#isipcinput)
-- [isIpcOutput](README.md#isipcoutput)
-- [serializeError](README.md#serializeerror)
-- [uniqueId](README.md#uniqueid)
+- [assertValidIpcHandler](../wiki/Home#assertvalidipchandler)
+- [assertValidIpcName](../wiki/Home#assertvalidipcname)
+- [isIpcEvent](../wiki/Home#isipcevent)
+- [isIpcInput](../wiki/Home#isipcinput)
+- [isIpcOutput](../wiki/Home#isipcoutput)
+- [serializeError](../wiki/Home#serializeerror)
+- [uniqueId](../wiki/Home#uniqueid)
 
 ## References
 
 ### default
 
-Renames and re-exports [NodeSimpleIpc](classes/NodeSimpleIpc.md)
+Renames and re-exports [NodeSimpleIpc](../wiki/NodeSimpleIpc)
 
 ## Type aliases
 
@@ -214,7 +212,7 @@ ___
 
 ### serializeError
 
-▸ **serializeError**(`err`): [`SerializedError`](interfaces/SerializedError.md)
+▸ **serializeError**(`err`): [`SerializedError`](../wiki/SerializedError)
 
 #### Parameters
 
@@ -224,7 +222,7 @@ ___
 
 #### Returns
 
-[`SerializedError`](interfaces/SerializedError.md)
+[`SerializedError`](../wiki/SerializedError)
 
 #### Defined in
 

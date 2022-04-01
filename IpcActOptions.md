@@ -1,12 +1,10 @@
-[node-simple-ipc](../README.md) / IpcActOptions
-
 # Interface: IpcActOptions
 
 ## Table of contents
 
 ### Properties
 
-- [timeout](IpcActOptions.md#timeout)
+- [timeout](../wiki/IpcActOptions#timeout)
 
 ## Properties
 
