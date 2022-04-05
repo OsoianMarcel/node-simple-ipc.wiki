@@ -30,6 +30,7 @@
 
 - [EventHandler](../wiki/Home#eventhandler)
 - [IpcHandler](../wiki/Home#ipchandler)
+- [RemoveHandler](../wiki/Home#removehandler)
 
 ### Functions
 
@@ -75,7 +76,7 @@ Renames and re-exports [NodeSimpleIpc](../wiki/NodeSimpleIpc)
 
 #### Defined in
 
-[src/types/node-simple-ipc.ts:20](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/types/node-simple-ipc.ts#L20)
+[src/types/node-simple-ipc.ts:20](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/types/node-simple-ipc.ts#L20)
 
 ___
 
@@ -106,7 +107,25 @@ ___
 
 #### Defined in
 
-[src/types/node-simple-ipc.ts:18](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/types/node-simple-ipc.ts#L18)
+[src/types/node-simple-ipc.ts:18](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/types/node-simple-ipc.ts#L18)
+
+___
+
+### RemoveHandler
+
+Ƭ **RemoveHandler**: () => `void`
+
+#### Type declaration
+
+▸ (): `void`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[src/types/node-simple-ipc.ts:22](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/types/node-simple-ipc.ts#L22)
 
 ## Functions
 
@@ -126,7 +145,7 @@ handlerFn is IpcHandler<unknown, unknown\>
 
 #### Defined in
 
-[src/utils/validation.ts:17](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/utils/validation.ts#L17)
+[src/utils/validation.ts:17](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/utils/validation.ts#L17)
 
 ___
 
@@ -146,7 +165,7 @@ name is string
 
 #### Defined in
 
-[src/utils/validation.ts:9](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/utils/validation.ts#L9)
+[src/utils/validation.ts:9](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/utils/validation.ts#L9)
 
 ___
 
@@ -166,7 +185,7 @@ data is IpcEvent<unknown\>
 
 #### Defined in
 
-[src/utils/validation.ts:57](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/utils/validation.ts#L57)
+[src/utils/validation.ts:57](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/utils/validation.ts#L57)
 
 ___
 
@@ -186,7 +205,7 @@ data is IpcInput<unknown\>
 
 #### Defined in
 
-[src/utils/validation.ts:27](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/utils/validation.ts#L27)
+[src/utils/validation.ts:27](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/utils/validation.ts#L27)
 
 ___
 
@@ -206,7 +225,7 @@ data is IpcOutput<unknown\>
 
 #### Defined in
 
-[src/utils/validation.ts:42](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/utils/validation.ts#L42)
+[src/utils/validation.ts:42](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/utils/validation.ts#L42)
 
 ___
 
@@ -226,7 +245,7 @@ ___
 
 #### Defined in
 
-[src/utils/serialize-error.ts:3](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/utils/serialize-error.ts#L3)
+[src/utils/serialize-error.ts:3](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/utils/serialize-error.ts#L3)
 
 ___
 
@@ -244,4 +263,4 @@ Next unique id.
 
 #### Defined in
 
-[src/utils/unique-id.ts:8](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/utils/unique-id.ts#L8)
+[src/utils/unique-id.ts:8](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/utils/unique-id.ts#L8)

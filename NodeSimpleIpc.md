@@ -30,11 +30,11 @@ Constructor.
 | Name | Type | Default value | Description |
 | :------ | :------ | :------ | :------ |
 | `ipcProcess` | [`IpcProcess`](../wiki/IpcProcess) | `process` | IPC process (NodeJS.process or ChildProcess). By default "process" will be used. |
-| `options?` | [`NodeSimpleIpcOptions`](../wiki/NodeSimpleIpcOptions) | `undefined` |  |
+| `options?` | [`NodeSimpleIpcOptions`](../wiki/NodeSimpleIpcOptions) | `undefined` | NodeSimpleIpc options. |
 
 #### Defined in
 
-[src/node-simple-ipc.ts:46](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L46)
+[src/node-simple-ipc.ts:47](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L47)
 
 ## Methods
 
@@ -66,15 +66,15 @@ The response.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:132](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L132)
+[src/node-simple-ipc.ts:133](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L133)
 
 ___
 
 ### add
 
-▸ **add**<`I`, `O`\>(`name`, `handlerFn`): [`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
+▸ **add**<`I`, `O`\>(`name`, `handlerFn`): [`RemoveHandler`](../wiki/Home#removehandler)
 
-Add an endpoint.
+Add a RPC.
 
 #### Type parameters
 
@@ -87,18 +87,18 @@ Add an endpoint.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `name` | `string` | Endpoint name. |
+| `name` | `string` | RPC name. |
 | `handlerFn` | [`IpcHandler`](../wiki/Home#ipchandler)<`I`, `O`\> | Handler function. |
 
 #### Returns
 
-[`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
+[`RemoveHandler`](../wiki/Home#removehandler)
 
-Returns a reference to the NodeSimpleIpc.
+Function you can call to remove the RPC.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:185](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L185)
+[src/node-simple-ipc.ts:186](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L186)
 
 ___
 
@@ -106,30 +106,30 @@ ___
 
 ▸ **emit**(`event`, `data?`): `boolean`
 
-Emit an event.
+Send an event over IPC.
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `event` | `string` | Event name. |
-| `data?` | `unknown` | Event data. |
+| `data?` | `unknown` | Event data (optional). |
 
 #### Returns
 
 `boolean`
 
-Returns true if the event has been sent.
+The sending result.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:234](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L234)
+[src/node-simple-ipc.ts:286](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L286)
 
 ___
 
 ### off
 
-▸ **off**<`T`\>(`event`, `handler`): [`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
+▸ **off**<`T`\>(`event`, `handler`): `void`
 
 Removes the specified listener from the listener array.
 
@@ -148,19 +148,19 @@ Removes the specified listener from the listener array.
 
 #### Returns
 
-[`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
+`void`
 
 Returns a reference to the NodeSimpleIpc.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:279](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L279)
+[src/node-simple-ipc.ts:275](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L275)
 
 ___
 
 ### on
 
-▸ **on**<`T`\>(`event`, `handler`): [`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
+▸ **on**<`T`\>(`event`, `handler`): [`RemoveHandler`](../wiki/Home#removehandler)
 
 Adds the listener function to the end of the listeners.
 
@@ -179,19 +179,19 @@ Adds the listener function to the end of the listeners.
 
 #### Returns
 
-[`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
+[`RemoveHandler`](../wiki/Home#removehandler)
 
-Returns a reference to the NodeSimpleIpc.
+Function you can call to remove the event handler.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:253](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L253)
+[src/node-simple-ipc.ts:239](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L239)
 
 ___
 
 ### once
 
-▸ **once**<`T`\>(`event`, `handler`): [`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
+▸ **once**<`T`\>(`event`, `handler`): [`RemoveHandler`](../wiki/Home#removehandler)
 
 Adds a one-time listener function for the event. The next time event is triggered, this listener is removed and then invoked.
 
@@ -210,13 +210,13 @@ Adds a one-time listener function for the event. The next time event is triggere
 
 #### Returns
 
-[`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
+[`RemoveHandler`](../wiki/Home#removehandler)
 
-Returns a reference to the NodeSimpleIpc.
+Function you can call to remove the event handler.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:266](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L266)
+[src/node-simple-ipc.ts:257](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L257)
 
 ___
 
@@ -235,7 +235,7 @@ Returns a reference to the NodeSimpleIpc.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:73](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L73)
+[src/node-simple-ipc.ts:74](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L74)
 
 ___
 
@@ -253,4 +253,4 @@ Returns a reference to the NodeSimpleIpc.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:89](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L89)
+[src/node-simple-ipc.ts:90](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L90)

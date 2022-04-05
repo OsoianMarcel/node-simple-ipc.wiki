@@ -16,7 +16,7 @@
 
 #### Defined in
 
-[src/types/io-types.ts:15](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/types/io-types.ts#L15)
+[src/types/io-types.ts:15](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/types/io-types.ts#L15)
 
 ___
 
@@ -26,7 +26,7 @@ ___
 
 #### Defined in
 
-[src/types/io-types.ts:16](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/types/io-types.ts#L16)
+[src/types/io-types.ts:16](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/types/io-types.ts#L16)
 
 ___
 
@@ -36,4 +36,4 @@ ___
 
 #### Defined in
 
-[src/types/io-types.ts:17](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/types/io-types.ts#L17)
+[src/types/io-types.ts:17](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/types/io-types.ts#L17)
