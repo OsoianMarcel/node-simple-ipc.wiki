@@ -4,21 +4,22 @@
 
 ### Methods
 
+- [off](../wiki/IpcProcess#off)
 - [on](../wiki/IpcProcess#on)
 - [send](../wiki/IpcProcess#send)
 
 ## Methods
 
-### on
+### off
 
-▸ **on**(`message`, `event`): `void`
+▸ **off**(`eventName`, `listener`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `message` | `string` |
-| `event` | `unknown` |
+| `eventName` | `string` |
+| `listener` | (`data`: `unknown`) => `void` |
 
 #### Returns
 
@@ -26,7 +27,28 @@
 
 #### Defined in
 
-[src/types/node-simple-ipc.ts:8](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/types/node-simple-ipc.ts#L8)
+[src/types/node-simple-ipc.ts:15](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/types/node-simple-ipc.ts#L15)
+
+___
+
+### on
+
+▸ **on**(`eventName`, `listener`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `eventName` | `string` |
+| `listener` | (`data`: `unknown`) => `void` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[src/types/node-simple-ipc.ts:14](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/types/node-simple-ipc.ts#L14)
 
 ___
 
@@ -46,4 +68,4 @@ ___
 
 #### Defined in
 
-[src/types/node-simple-ipc.ts:7](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/types/node-simple-ipc.ts#L7)
+[src/types/node-simple-ipc.ts:13](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/types/node-simple-ipc.ts#L13)

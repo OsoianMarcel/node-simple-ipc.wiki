@@ -14,12 +14,14 @@
 - [off](../wiki/NodeSimpleIpc#off)
 - [on](../wiki/NodeSimpleIpc#on)
 - [once](../wiki/NodeSimpleIpc#once)
+- [startService](../wiki/NodeSimpleIpc#startservice)
+- [stopService](../wiki/NodeSimpleIpc#stopservice)
 
 ## Constructors
 
 ### constructor
 
-• **new NodeSimpleIpc**(`ipcProc?`)
+• **new NodeSimpleIpc**(`ipcProcess?`, `options?`)
 
 Constructor.
 
@@ -27,11 +29,12 @@ Constructor.
 
 | Name | Type | Default value | Description |
 | :------ | :------ | :------ | :------ |
-| `ipcProc` | [`IpcProcess`](../wiki/IpcProcess) | `process` | IPC process (NodeJS.process or ChildProcess). By default "process" will be used. |
+| `ipcProcess` | [`IpcProcess`](../wiki/IpcProcess) | `process` | IPC process (NodeJS.process or ChildProcess). By default "process" will be used. |
+| `options?` | [`NodeSimpleIpcOptions`](../wiki/NodeSimpleIpcOptions) | `undefined` |  |
 
 #### Defined in
 
-[src/node-simple-ipc.ts:34](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/node-simple-ipc.ts#L34)
+[src/node-simple-ipc.ts:46](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L46)
 
 ## Methods
 
@@ -53,7 +56,7 @@ Start a request.
 | :------ | :------ | :------ |
 | `name` | `string` | Endpoint name. |
 | `data?` | `unknown` | Request data (optional). |
-| `options` | [`IpcActOptions`](../wiki/IpcActOptions) | Request options. |
+| `options?` | [`IpcActOptions`](../wiki/IpcActOptions) | Request options. |
 
 #### Returns
 
@@ -63,7 +66,7 @@ The response.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:50](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/node-simple-ipc.ts#L50)
+[src/node-simple-ipc.ts:132](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L132)
 
 ___
 
@@ -95,7 +98,7 @@ Returns a reference to the NodeSimpleIpc.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:99](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/node-simple-ipc.ts#L99)
+[src/node-simple-ipc.ts:185](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L185)
 
 ___
 
@@ -120,7 +123,7 @@ Returns true if the event has been sent.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:152](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/node-simple-ipc.ts#L152)
+[src/node-simple-ipc.ts:234](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L234)
 
 ___
 
@@ -151,7 +154,7 @@ Returns a reference to the NodeSimpleIpc.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:197](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/node-simple-ipc.ts#L197)
+[src/node-simple-ipc.ts:279](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L279)
 
 ___
 
@@ -182,7 +185,7 @@ Returns a reference to the NodeSimpleIpc.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:171](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/node-simple-ipc.ts#L171)
+[src/node-simple-ipc.ts:253](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L253)
 
 ___
 
@@ -213,4 +216,41 @@ Returns a reference to the NodeSimpleIpc.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:184](https://github.com/OsoianMarcel/node-simple-ipc/blob/4604efe/src/node-simple-ipc.ts#L184)
+[src/node-simple-ipc.ts:266](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L266)
+
+___
+
+### startService
+
+▸ **startService**(): [`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
+
+Starts the service.
+By default the service is started on construction.
+
+#### Returns
+
+[`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
+
+Returns a reference to the NodeSimpleIpc.
+
+#### Defined in
+
+[src/node-simple-ipc.ts:73](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L73)
+
+___
+
+### stopService
+
+▸ **stopService**(): [`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
+
+Stops the service.
+
+#### Returns
+
+[`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
+
+Returns a reference to the NodeSimpleIpc.
+
+#### Defined in
+
+[src/node-simple-ipc.ts:89](https://github.com/OsoianMarcel/node-simple-ipc/blob/bcea6c3/src/node-simple-ipc.ts#L89)
