@@ -17,7 +17,7 @@ Default act timeout in miliseconds.
 
 #### Defined in
 
-[src/types/node-simple-ipc.ts:8](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/types/node-simple-ipc.ts#L8)
+[src/types/node-simple-ipc.ts:8](https://github.com/OsoianMarcel/node-simple-ipc/blob/b47b13c/src/types/node-simple-ipc.ts#L8)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[src/types/node-simple-ipc.ts:9](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/types/node-simple-ipc.ts#L9)
+[src/types/node-simple-ipc.ts:9](https://github.com/OsoianMarcel/node-simple-ipc/blob/b47b13c/src/types/node-simple-ipc.ts#L9)

@@ -14,8 +14,6 @@
 - [off](../wiki/NodeSimpleIpc#off)
 - [on](../wiki/NodeSimpleIpc#on)
 - [once](../wiki/NodeSimpleIpc#once)
-- [startService](../wiki/NodeSimpleIpc#startservice)
-- [stopService](../wiki/NodeSimpleIpc#stopservice)
 
 ## Constructors
 
@@ -34,7 +32,7 @@ Constructor.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:47](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L47)
+[src/node-simple-ipc.ts:47](https://github.com/OsoianMarcel/node-simple-ipc/blob/b47b13c/src/node-simple-ipc.ts#L47)
 
 ## Methods
 
@@ -42,7 +40,7 @@ Constructor.
 
 ▸ **act**<`D`\>(`name`, `data?`, `options?`): `Promise`<`D`\>
 
-Start a request.
+Start a RPC request.
 
 #### Type parameters
 
@@ -54,7 +52,7 @@ Start a request.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `name` | `string` | Endpoint name. |
+| `name` | `string` | RPC name. |
 | `data?` | `unknown` | Request data (optional). |
 | `options?` | [`IpcActOptions`](../wiki/IpcActOptions) | Request options. |
 
@@ -66,7 +64,7 @@ The response.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:133](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L133)
+[src/node-simple-ipc.ts:102](https://github.com/OsoianMarcel/node-simple-ipc/blob/b47b13c/src/node-simple-ipc.ts#L102)
 
 ___
 
@@ -74,7 +72,7 @@ ___
 
 ▸ **add**<`I`, `O`\>(`name`, `handlerFn`): [`RemoveHandler`](../wiki/Home#removehandler)
 
-Add a RPC.
+Add a RPC endpoint.
 
 #### Type parameters
 
@@ -94,11 +92,11 @@ Add a RPC.
 
 [`RemoveHandler`](../wiki/Home#removehandler)
 
-Function you can call to remove the RPC.
+Function you can call to remove the RPC endpoint.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:186](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L186)
+[src/node-simple-ipc.ts:155](https://github.com/OsoianMarcel/node-simple-ipc/blob/b47b13c/src/node-simple-ipc.ts#L155)
 
 ___
 
@@ -123,7 +121,7 @@ The sending result.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:286](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L286)
+[src/node-simple-ipc.ts:256](https://github.com/OsoianMarcel/node-simple-ipc/blob/b47b13c/src/node-simple-ipc.ts#L256)
 
 ___
 
@@ -154,7 +152,7 @@ Returns a reference to the NodeSimpleIpc.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:275](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L275)
+[src/node-simple-ipc.ts:245](https://github.com/OsoianMarcel/node-simple-ipc/blob/b47b13c/src/node-simple-ipc.ts#L245)
 
 ___
 
@@ -185,7 +183,7 @@ Function you can call to remove the event handler.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:239](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L239)
+[src/node-simple-ipc.ts:209](https://github.com/OsoianMarcel/node-simple-ipc/blob/b47b13c/src/node-simple-ipc.ts#L209)
 
 ___
 
@@ -216,41 +214,4 @@ Function you can call to remove the event handler.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:257](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L257)
-
-___
-
-### startService
-
-▸ **startService**(): [`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
-
-Starts the service.
-By default the service is started on construction.
-
-#### Returns
-
-[`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
-
-Returns a reference to the NodeSimpleIpc.
-
-#### Defined in
-
-[src/node-simple-ipc.ts:74](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L74)
-
-___
-
-### stopService
-
-▸ **stopService**(): [`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
-
-Stops the service.
-
-#### Returns
-
-[`NodeSimpleIpc`](../wiki/NodeSimpleIpc)
-
-Returns a reference to the NodeSimpleIpc.
-
-#### Defined in
-
-[src/node-simple-ipc.ts:90](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/node-simple-ipc.ts#L90)
+[src/node-simple-ipc.ts:227](https://github.com/OsoianMarcel/node-simple-ipc/blob/b47b13c/src/node-simple-ipc.ts#L227)

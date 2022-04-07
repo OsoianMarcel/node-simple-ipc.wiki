@@ -29,14 +29,14 @@
 
 ### constructor
 
-• **new RemoteError**(`message?`, `remoteError`)
+• **new RemoteError**(`message`, `remoteError`)
 
 #### Parameters
 
-| Name | Type | Default value |
-| :------ | :------ | :------ |
-| `message` | `string` | `'Remote error.'` |
-| `remoteError` | [`SerializedError`](../wiki/SerializedError) | `undefined` |
+| Name | Type |
+| :------ | :------ |
+| `message` | `string` |
+| `remoteError` | [`SerializedError`](../wiki/SerializedError) |
 
 #### Overrides
 
@@ -44,7 +44,7 @@ Error.constructor
 
 #### Defined in
 
-[src/errors/remote-error.ts:6](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/errors/remote-error.ts#L6)
+[src/errors/remote-error.ts:6](https://github.com/OsoianMarcel/node-simple-ipc/blob/b47b13c/src/errors/remote-error.ts#L6)
 
 ## Properties
 
@@ -82,7 +82,7 @@ ___
 
 #### Defined in
 
-[src/errors/remote-error.ts:4](https://github.com/OsoianMarcel/node-simple-ipc/blob/c69968e/src/errors/remote-error.ts#L4)
+[src/errors/remote-error.ts:4](https://github.com/OsoianMarcel/node-simple-ipc/blob/b47b13c/src/errors/remote-error.ts#L4)
 
 ___
 
