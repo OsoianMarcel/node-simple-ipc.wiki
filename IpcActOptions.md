@@ -16,4 +16,4 @@ Act timeout in miliseconds.
 
 #### Defined in
 
-[src/types/node-simple-ipc.ts:3](https://github.com/OsoianMarcel/node-simple-ipc/blob/b47b13c/src/types/node-simple-ipc.ts#L3)
+[src/types/node-simple-ipc.ts:3](https://github.com/OsoianMarcel/node-simple-ipc/blob/93d0f0a/src/types/node-simple-ipc.ts#L3)

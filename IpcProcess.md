@@ -27,7 +27,7 @@
 
 #### Defined in
 
-[src/types/node-simple-ipc.ts:15](https://github.com/OsoianMarcel/node-simple-ipc/blob/b47b13c/src/types/node-simple-ipc.ts#L15)
+[src/types/node-simple-ipc.ts:15](https://github.com/OsoianMarcel/node-simple-ipc/blob/93d0f0a/src/types/node-simple-ipc.ts#L15)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[src/types/node-simple-ipc.ts:14](https://github.com/OsoianMarcel/node-simple-ipc/blob/b47b13c/src/types/node-simple-ipc.ts#L14)
+[src/types/node-simple-ipc.ts:14](https://github.com/OsoianMarcel/node-simple-ipc/blob/93d0f0a/src/types/node-simple-ipc.ts#L14)
 
 ___
 
@@ -68,4 +68,4 @@ ___
 
 #### Defined in
 
-[src/types/node-simple-ipc.ts:13](https://github.com/OsoianMarcel/node-simple-ipc/blob/b47b13c/src/types/node-simple-ipc.ts#L13)
+[src/types/node-simple-ipc.ts:13](https://github.com/OsoianMarcel/node-simple-ipc/blob/93d0f0a/src/types/node-simple-ipc.ts#L13)
