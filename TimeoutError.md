@@ -42,7 +42,7 @@ Error.constructor
 
 #### Defined in
 
-[src/errors/timeout-error.ts:2](https://github.com/OsoianMarcel/node-simple-ipc/blob/93d0f0a/src/errors/timeout-error.ts#L2)
+[src/errors/timeout-error.ts:2](https://github.com/OsoianMarcel/node-simple-ipc/blob/ed14f14/src/errors/timeout-error.ts#L2)
 
 ## Properties
 

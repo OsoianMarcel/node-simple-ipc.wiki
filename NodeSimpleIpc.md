@@ -32,7 +32,7 @@ Constructor.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:47](https://github.com/OsoianMarcel/node-simple-ipc/blob/93d0f0a/src/node-simple-ipc.ts#L47)
+[src/node-simple-ipc.ts:47](https://github.com/OsoianMarcel/node-simple-ipc/blob/ed14f14/src/node-simple-ipc.ts#L47)
 
 ## Methods
 
@@ -64,7 +64,7 @@ The response.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:102](https://github.com/OsoianMarcel/node-simple-ipc/blob/93d0f0a/src/node-simple-ipc.ts#L102)
+[src/node-simple-ipc.ts:101](https://github.com/OsoianMarcel/node-simple-ipc/blob/ed14f14/src/node-simple-ipc.ts#L101)
 
 ___
 
@@ -96,7 +96,7 @@ Function you can call to remove the RPC endpoint.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:155](https://github.com/OsoianMarcel/node-simple-ipc/blob/93d0f0a/src/node-simple-ipc.ts#L155)
+[src/node-simple-ipc.ts:154](https://github.com/OsoianMarcel/node-simple-ipc/blob/ed14f14/src/node-simple-ipc.ts#L154)
 
 ___
 
@@ -121,7 +121,7 @@ The sending result.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:256](https://github.com/OsoianMarcel/node-simple-ipc/blob/93d0f0a/src/node-simple-ipc.ts#L256)
+[src/node-simple-ipc.ts:255](https://github.com/OsoianMarcel/node-simple-ipc/blob/ed14f14/src/node-simple-ipc.ts#L255)
 
 ___
 
@@ -152,7 +152,7 @@ Returns a reference to the NodeSimpleIpc.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:245](https://github.com/OsoianMarcel/node-simple-ipc/blob/93d0f0a/src/node-simple-ipc.ts#L245)
+[src/node-simple-ipc.ts:244](https://github.com/OsoianMarcel/node-simple-ipc/blob/ed14f14/src/node-simple-ipc.ts#L244)
 
 ___
 
@@ -183,7 +183,7 @@ Function you can call to remove the event handler.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:209](https://github.com/OsoianMarcel/node-simple-ipc/blob/93d0f0a/src/node-simple-ipc.ts#L209)
+[src/node-simple-ipc.ts:208](https://github.com/OsoianMarcel/node-simple-ipc/blob/ed14f14/src/node-simple-ipc.ts#L208)
 
 ___
 
@@ -214,4 +214,4 @@ Function you can call to remove the event handler.
 
 #### Defined in
 
-[src/node-simple-ipc.ts:227](https://github.com/OsoianMarcel/node-simple-ipc/blob/93d0f0a/src/node-simple-ipc.ts#L227)
+[src/node-simple-ipc.ts:226](https://github.com/OsoianMarcel/node-simple-ipc/blob/ed14f14/src/node-simple-ipc.ts#L226)
